@@ -20,7 +20,7 @@ def product_node(state):
     user_msg = state["user_input"] or ""
     user_msg_clean = re.sub(r'[^\w\s]', '', user_msg.lower())
 
-    # 1️⃣ Pricing question
+    #  Pricing question
     pricing_keywords = ["price", "pricing", "plan", "plans", "cost", "features"]
     if any(k in user_msg_clean for k in pricing_keywords):
         answer = answer_product_query(user_msg)
@@ -29,14 +29,14 @@ def product_node(state):
         state["messages"].append(combined_response)
         return state
 
-    # 2️⃣ High intent detection
+    #  High intent detection
     high_intent_keywords = ["try", "pro", "yes", "sure", "okay", "sign up", "get started"]
     if any(k in user_msg_clean for k in high_intent_keywords):
         state["intent"] = "HIGH_INTENT"
         state["messages"].append("Great! May I have your name?")
         return state
 
-    # 3️⃣ Fallback
+    #  Fallback
     state["messages"].append("How can I help you today?")
     return state
 

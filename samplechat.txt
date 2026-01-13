@@ -1,0 +1,18 @@
+User: Hi
+Agent: Hello! How can I help you today?
+
+User: What are your pricing plans?
+Agent: We offer two plans...
+
+User: I want to try Pro plan
+Agent: Great! May I have your name?
+
+User: My name is Rahul
+Agent: Thanks. Could you share your email address?
+
+User: rahul@example.com
+Agent: Which platform do you create content on?
+
+User: YouTube
+Lead captured successfully: Rahul, rahul@example.com, YouTube
+Agent: Thanks! Your details have been shared with our team.
